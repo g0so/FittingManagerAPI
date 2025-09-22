@@ -1,0 +1,6 @@
+@FittingManagerAPI_HostAddress = http://localhost:5098
+
+GET {{FittingManagerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
